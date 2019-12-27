@@ -7,12 +7,17 @@ GoldenDict主程序随代码版本变化不时更新，基础运行包只在编�
 
 #### 主程序：
 2019年12月26日: 启动界面，详示加载时间等信息，更有多核实验特性加持，速度升级！处理了已发现的内存泄漏问题，稳定性加强！
+<br>
 [GoldenDict-Qt-5.12.6-vs-16.3.9-x64-2019E-超极速版](https://pan.baidu.com/s/1le5f6TQ4EEDiYDNO6PV6oA)：fzyv
+<br>
 [GoldenDict-Qt-5.9.8-mingw32-2019E-超极速版](https://pan.baidu.com/s/1jWlTseAIe0XzkiWGJ0r2Fg)：ulmu
+<br>
 本版支持FMOD Ex发音引擎，运行时动态检测加载fmodex64.dll，自行下载最新版本的fmodex64.dll放置到goldendict的程序目录即可，但无fmodex64.dll也不影响软件运行，只是少了个发音引擎而已，默认启用ffmpeg发音引擎。
+
 #### 基础包：
 2019年11月26日:
     [整包--GoldenDict-Qt-5.12.6-msvc2019-16.3.9-x64-极速版: idqn](https://pan.baidu.com/s/1Urhc0XGRCmKvKBpToqDINA)
+<br>
 2019年11月25日:
    [整包--GoldenDict-Qt-5.9.8-mingw32-x86: fr7t](https://pan.baidu.com/s/1nf-mnXbTmAZ6CnvwBhlFfg) 
 
@@ -23,6 +28,7 @@ GoldenDict主程序随代码版本变化不时更新，基础运行包只在编�
 [牛津高阶双解8-勘误](https://www.pdawiki.com/forum/thread-31944-1-1.html?x=301988)  [经典的牛4双解](https://www.pdawiki.com/forum/thread-36097-1-1.html?x=301988)  [牛津高阶双解9](https://www.pdawiki.com/forum/thread-34097-1-1.html?x=301988)
 #### 个人制作：
 词典样式表：[韦氏高阶 牛高双解8 FF柯林斯 FF郎文5++ 牛津小学](https://pan.baidu.com/s/1JnErG8hVdPOTyV7dss0A7w) :[rl29]
+<br>
 [动画词典: 物理](https://pan.baidu.com/s/1S4Xe0is9X3QpmwDvZFAdPQ)
 
 ### Flash动画演示[多词典动画演示Gif--高清版下载](https://pan.baidu.com/s/1GyzwzXFKzckQm0lay0Ab8w)：
