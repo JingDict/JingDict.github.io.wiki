@@ -12,7 +12,6 @@ GoldenDict主程序随代码版本变化不时更新，基础运行包只在编�
 <br>
 [GoldenDict-Qt-5.9.8-mingw32-2019E-超极速版](https://pan.baidu.com/s/1jWlTseAIe0XzkiWGJ0r2Fg)：ulmu
 <br>
-[![GIF.gif](https://i.postimg.cc/K83Y0qMm/GIF.gif)](https://postimg.cc/jDKK5hc1)
 本版支持FMOD Ex发音引擎，运行时动态检测加载fmodex64.dll，自行下载最新版本的fmodex64.dll放置到goldendict的程序目录即可，但无fmodex64.dll也不影响软件运行，只是少了个发音引擎而已，默认启用ffmpeg发音引擎。
 
 #### 基础包：
