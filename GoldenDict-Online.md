@@ -6,6 +6,7 @@ GoldenDict主程序随代码版本变化不时更新，基础运行包只在编�
 适用OS版本：>= Windows 7 x86 sp1，>= Windows 7 x64 sp1。
 
 #### 主程序：
+2019年1月11日：[后续主程序更新地址](https://github.com/nonwill/nwDeployed)。
 2019年12月29日: 支持修改字典显示名称；消灭一堆内存泄漏问题，稳定性加强；启动界面，加载/索引信息提示；并发初始化索引和加载词典（仅超极速版支持），大大减少启动时间和重新扫描文件的耗时。
 <br>
 [GoldenDict-E4 需要先在E3基础上升级](https://pan.baidu.com/s/1k39KBcT0KmCntAeDRNdT1w)
