@@ -4,7 +4,7 @@
 #### 注意：
 GoldenDict主程序随代码版本变化不时更新，基础运行包只在编译/运行环境变化后定期更新。mingw32版本可直接使用（不存在运行时依赖），使用msvc2019版本前请确认已经安装了微软最新的**msvc2015-2019运行时库（下载：[x64](https://aka.ms/vs/16/release/vc_redist.x64.exe), [x86](https://aka.ms/vs/16/release/vc_redist.x86.exe)）**，Win10最新版本如已自带运行时库，可忽略。
 适用OS版本：>= Windows 7 x86 sp1，>= Windows 7 x64 sp1。
-
+#### [详细更新日志](https://forum.freemdict.com/t/topic/199/259)
 #### 主程序：
 2019年1月11日：[后续主程序更新地址](https://github.com/nonwill/nwDeployed)。<br/>
 2019年12月29日: 支持修改字典显示名称；消灭一堆内存泄漏问题，稳定性加强；启动界面，加载/索引信息提示；并发初始化索引和加载词典（仅超极速版支持），大大减少启动时间和重新扫描文件的耗时。
