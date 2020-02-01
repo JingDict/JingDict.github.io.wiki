@@ -4,9 +4,9 @@
 #### 注意：
 GoldenDict主程序随代码版本变化不时更新，基础运行包只在编译/运行环境变化后定期更新。mingw32版本可直接使用（不存在运行时依赖），使用msvc2019版本前请确认已经安装了微软最新的**msvc2015-2019运行时库（下载：[x64](https://aka.ms/vs/16/release/vc_redist.x64.exe), [x86](https://aka.ms/vs/16/release/vc_redist.x86.exe)）**，Win10最新版本如已自带运行时库，可忽略。
 适用OS版本：>= Windows 7 x86 sp1，>= Windows 7 x64 sp1。
-#### [详细更新日志](https://forum.freemdict.com/t/topic/199/259)
+#### [后续主程序更新详细日志](https://forum.freemdict.com/t/topic/199/259)
 #### 主程序：
-2019年1月11日：[后续主程序更新地址](https://github.com/nonwill/nwDeployed)。<br/>
+2019年1月11日：[更新地址](https://github.com/nonwill/nwDeployed)。<br/>
 <br>
 本版支持FMOD Ex发音引擎，运行时动态检测加载fmodex64.dll，自行下载最新版本的fmodex64.dll放置到goldendict的程序目录即可，但无fmodex64.dll也不影响软件运行，只是少了个发音引擎而已，默认启用ffmpeg发音引擎。
 
