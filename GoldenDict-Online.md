@@ -16,7 +16,9 @@ GoldenDict主程序随代码版本变化不时更新，基础运行包只在编�
 <br>
 2019年11月25日:
    [整包--GoldenDict-Qt-5.9.8-mingw32-x86: fr7t](https://pan.baidu.com/s/1nf-mnXbTmAZ6CnvwBhlFfg) 
-
+## 欢迎支持：
+![微信](https://s2.ax1x.com/2020/02/12/17HYMn.png) 
+![支付宝](https://s2.ax1x.com/2020/02/12/17Hsz9.jpg) 
 ### 词典推荐：
 #### From [FreeMdict](https://freemdict.com/): 
 [朗文英语写作活用词典英汉双解](https://freemdict.com/2019/06/09/%e6%9c%97%e6%96%87%e8%8b%b1%e8%af%ad%e5%86%99%e4%bd%9c%e6%b4%bb%e7%94%a8%e8%af%8d%e5%85%b8%e8%8b%b1%e6%b1%89%e5%8f%8c%e8%a7%a3/)  [韦氏高阶英汉双解](https://freemdict.com/2019/05/27/%e3%80%90%e8%bd%ac%e8%bd%bd%e3%80%91%e9%9f%a6%e6%b0%8f%e9%ab%98%e9%98%b6%e8%8b%b1%e6%b1%89%e5%8f%8c%e8%a7%a3v3/)  [ff-collins COBUILD双解](https://freemdict.com/2018/08/29/ff-collins-css/)  [朗文5++ ·双解·例句发音](https://freemdict.com/2018/06/04/%e8%8b%b1%e6%b1%89-%e6%9c%97%e6%96%875-%c2%b7%e5%8f%8c%e8%a7%a3%c2%b7%e4%be%8b%e5%8f%a5%e5%8f%91%e9%9f%b3/)
