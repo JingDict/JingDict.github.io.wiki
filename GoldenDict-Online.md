@@ -11,11 +11,7 @@ GoldenDict主程序随代码版本变化不时更新，基础运行包只在编�
 本版支持FMOD Ex发音引擎，运行时动态检测加载fmodex64.dll，自行下载最新版本的fmodex64.dll放置到goldendict的程序目录即可，但无fmodex64.dll也不影响软件运行，只是少了个发音引擎而已，默认启用ffmpeg发音引擎。
 
 #### 基础包：
-2019年11月26日:
-    [整包--GoldenDict-Qt-5.12.6-msvc2019-16.3.9-x64-极速版: idqn](https://pan.baidu.com/s/1Urhc0XGRCmKvKBpToqDINA)
-<br>
-2019年11月25日:
-   [整包--GoldenDict-Qt-5.9.8-mingw32-x86: fr7t](https://pan.baidu.com/s/1nf-mnXbTmAZ6CnvwBhlFfg) 
+##### [最新整包下载及主程序更新详细日志](https://forum.freemdict.com/t/topic/199/1)
 ## 欢迎支持：
 ![微信](https://s2.ax1x.com/2020/02/12/17HYMn.png) 
 ![支付宝](https://s2.ax1x.com/2020/02/12/17Hsz9.jpg) 
